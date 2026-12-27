@@ -46,3 +46,13 @@ python password_checker.py
 
 ## Security
 The password is not printed or saved to a file.
+## Test Results
+
+| Password | Strength |
+|---|---|
+| password123 | Weak |
+| 123456 | Weak |
+| qwerty | Weak |
+| Hello123 | Weak |
+| MyPassword@123 | Strong |
+| RainyDay#2026Cloud | Strong |
